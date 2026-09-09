@@ -1,13 +1,20 @@
 {
   "expo": {
-    "name": "medial-app-expo",
-    "slug": "medial-app-expo",
+    "name": "Medial App",
+    "slug": "medial-app",
     "version": "1.0.0",
+    "scheme": "medial-app",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-sqlite"
+    ],
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.wizzistar.medial-app"
     },
     "android": {
       "adaptiveIcon": {
